@@ -8,7 +8,7 @@ Everything here is a simulated lab. Nothing comes from a production network.
 
 | Lab | Topics | Status |
 | --- | --- | --- |
-| [1. Two networks through a router](lab-01-two-networks/) | Subnetting, router interfaces, default gateways | In progress |
+| [1. Two networks through a router](lab-01-two-networks/) | Subnetting, router interfaces, default gateways | Complete |
 | 2. Small office with VLANs | VLANs, access ports, trunk links | Planned |
 | 3. Routing between VLANs | Inter-VLAN routing, static routes | Planned |
 | 4. Two connected sites | OSPF, NAT, access lists | Planned |
